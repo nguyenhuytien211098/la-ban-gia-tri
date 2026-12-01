@@ -14,7 +14,7 @@ function render(){
   v.innerHTML=views[current]();bind();
 }
 function homeView(){let j=store.get('journal',[]),g=store.get('goal',null),b=store.get('breakCount',0);return `
-<section class="hero"><div class="hero-content"><div class="hero-kicker">✦ MỘT HÀNH TRÌNH NHỎ DÀNH CHO BẠN ✦</div><h1>“Đừng chỉ cố gắng<br>để trở thành người giỏi nhất.<br>Hãy hiểu mình đang cố gắng vì điều gì!”</h1><p>Một hành trình nhỏ để nhận diện giá trị, rèn luyện thói quen lành mạnh và tìm lại động lực từ bên trong.</p><button class="btn" data-go="compass">Bắt đầu hành trình ↗</button></div></section>
+<section class="hero"><div class="hero-content"><div class="hero-kicker">✦ MỘT HÀNH TRÌNH NHỎ DÀNH CHO BẠN ✦</div><h1>Đừng chỉ cố gắng để trở thành người giỏi nhất.<span>Hãy hiểu mình đang cố gắng vì điều gì!</span></h1><p>Một hành trình nhỏ để nhận diện giá trị, rèn luyện thói quen lành mạnh và tìm lại động lực từ bên trong.</p><button class="btn" data-go="compass">Bắt đầu hành trình ↗</button></div></section>
 <div class="quick-grid">
 <div class="quick-card" data-go="compass"><div class="quick-icon">✥</div><b>La bàn Giá trị</b><small>15 phút định hướng bản thân</small></div>
 <div class="quick-card" data-go="journal"><div class="quick-icon">📖</div><b>Nhật ký 3 dòng</b><small>Tự đối thoại mỗi ngày</small></div>
