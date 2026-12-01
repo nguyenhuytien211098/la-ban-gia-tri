@@ -1,0 +1,2 @@
+import {firebaseConfig} from './firebase-config.js';
+if(firebaseConfig.apiKey){try{const {initializeApp}=await import('https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js');const a=await import('https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js');const f=await import('https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js');const app=initializeApp(firebaseConfig);window.attachCloud({...a,...f,auth:a.getAuth(app),db:f.getFirestore(app)});}catch(e){console.error(e)}}
